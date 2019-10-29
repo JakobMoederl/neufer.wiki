@@ -5,7 +5,7 @@ Welcome Traveler, to my world. It's called Neufer and it is a place for
 epic adventures and quest. See the following links to get started:
 
 - [Notes for my ongoing sessions](session_notes.md)
-- [Player Characters](characters/index.md)
+- [Player Characters](characters/index)
 - [Places descriptions](places/index.md)
 - [NPCs](npcs/index.md)
 - [Magic Items](items/index.md)
