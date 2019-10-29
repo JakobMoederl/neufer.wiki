@@ -1,3 +1,0 @@
-# Lore
-
-    TODO: Insert Stuff 
